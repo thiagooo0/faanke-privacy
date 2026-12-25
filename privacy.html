@@ -32,10 +32,10 @@
 
 <!-- ============================ ENGLISH ============================ -->
 <section data-lang="en">
-  <p class="lede">Faanke has no server, no account and no analytics, and keeps
-  nothing about you anywhere but your own device. Faanke for Mac never touches
-  the network. Faanke for iPhone and iPad goes online for one optional feature, the
-  weather, and then talks only to Apple.</p>
+  <p class="lede">Faanke has no server, no account and no analytics, and we receive nothing about
+  you. Faanke for Mac never touches the network. Faanke for iPhone and iPad goes online
+  only for two optional features: the weather, which talks to Apple, and song lyrics,
+  which talk to the lyrics library LRCLIB and, if you connect it, to Spotify.</p>
 
   <h2>What Faanke stores</h2>
   <p>Everything Faanke saves stays on your own Mac, iPhone or iPad, inside the app's
@@ -52,6 +52,9 @@
     <li><strong>On iPhone and iPad, if weather is on:</strong> the latest forecast and the
       place it was fetched for (see below).</li>
     <li><strong>On iPhone and iPad: whether you have unlocked Faanke Pro.</strong></li>
+    <li><strong>On iPhone and iPad, if you connect Spotify for lyrics:</strong> the
+      Client ID you entered, and the sign-in Spotify gives the app, kept in the
+      device's Keychain.</li>
   </ul>
   <p>That's the complete list. No name, no email, no device identifier, no usage
   analytics, no crash reports. There is no server, so there is no copy of any of
@@ -84,6 +87,31 @@
   <p>You can turn weather off in Faanke's settings, or withdraw location access
   at any time in iOS Settings › Privacy &amp; Security › Location Services.</p>
 
+  <h2>Faanke for iPhone and iPad: song lyrics</h2>
+  <p>Lyrics are off until you turn them on for a clock effect and connect a music app. When they are on:</p>
+  <ul>
+    <li><strong>Apple Music:</strong> with your permission, Faanke reads on the device
+      which song is playing in the Music app and how far along it is. It does not look
+      through the rest of your library.</li>
+    <li><strong>Spotify:</strong> you sign in on Spotify's own page, so Faanke never sees
+      your password. While lyrics are on screen, the app asks Spotify directly which song
+      is playing and how far along it is. It cannot change anything in your Spotify
+      account. Spotify handles these requests under its own
+      <a href="https://www.spotify.com/privacy">privacy policy</a>.</li>
+    <li><strong>Finding the lyrics:</strong> the song's title, artist, album and length are
+      sent to <a href="https://lrclib.net">LRCLIB</a>, a public lyrics library run by
+      others, together with an ID that says the request comes from Faanke. That ID is the
+      same for everyone. No name, account or location is sent.</li>
+    <li>As with any website, LRCLIB's servers can see your IP address and may log it with the
+      request. LRCLIB also counts what is searched for, without linking it to a person,
+      and may show popular searches publicly. See its
+      <a href="https://lrclib.net/privacy">privacy policy</a>.</li>
+    <li>Songs and lyrics are kept in memory only, and are gone when the app closes. We never
+      receive any of it.</li>
+  </ul>
+  <p>You can turn lyrics off in the effect, or disconnect Apple Music or Spotify in the
+  lyrics options, at any time. Disconnecting Spotify deletes its sign-in from the device.</p>
+
   <h2>Photos (iPhone and iPad)</h2>
   <p>Photos for a photo-wall background are picked in Apple's own photo picker,
   so Faanke never gets access to your library — only to the photos you choose.
@@ -111,8 +139,8 @@
 
   <h2>No third parties</h2>
   <p>Faanke contains no analytics SDK, no advertising SDK, no crash reporter and
-  no tracking of any kind. Apart from the weather requests to Apple described
-  above, nothing is shared with anyone, and nothing is ever sold.</p>
+  no tracking of any kind. Apart from the weather requests to Apple and the lyrics requests to LRCLIB and
+  Spotify described above, nothing is shared with anyone, and nothing is ever sold.</p>
 
   <h2>Deleting your data</h2>
   <p><strong>Mac:</strong> moving Faanke to the Trash removes its sandbox
@@ -120,7 +148,9 @@
   <p><strong>iPhone and iPad:</strong> deleting the app removes its records, effects,
   photos, settings and weather data. The one exception is the small
   “unlocked” flag in the Keychain, which iOS may keep after the app is deleted;
-  it holds no personal information and never leaves the device. If you back up your iPhone or iPad to iCloud or a computer, iOS includes Faanke's data in that
+  it holds no personal information and never leaves the device. If you connected Spotify, its sign-in is also in the Keychain and may be kept in
+  the same way; disconnect Spotify before deleting the app to remove it at once.
+  Otherwise Faanke erases it if you install and open the app again. If you back up your iPhone or iPad to iCloud or a computer, iOS includes Faanke's data in that
   backup, as it does for every app.</p>
 
   <h2>Children</h2>
@@ -135,13 +165,13 @@
   <p>Questions about privacy, or about Faanke in general:
   <a href="mailto:kwoksw96@gmail.com">kwoksw96@gmail.com</a></p>
 
-  <p class="updated">Last updated: 1 October 2026</p>
+  <p class="updated">Last updated: 25 December 2026</p>
 </section>
 
 <!-- ========================= 简体中文 ========================= -->
 <section data-lang="zh-Hans">
-  <p class="lede">Faanke 没有服务器、没有账号、没有统计，关于你的一切都只留在你自己的设备上。Mac
-  版完全不联网；iPhone 和 iPad 版只为一个可选功能——天气——联网，而且只和 Apple 通信。</p>
+  <p class="lede">Faanke 没有服务器、没有账号、没有统计，我们收不到任何关于你的信息。Mac
+  版完全不联网；iPhone 和 iPad 版只为两个可选功能联网：天气，只和 Apple 通信；歌词，和歌词库 LRCLIB 通信，如果你连接了 Spotify，也和 Spotify 通信。</p>
 
   <h2>Faanke 会保存什么</h2>
   <p>Faanke 保存的所有内容都只存在你自己的 Mac、iPhone 或 iPad 上，位于 App 自己的存储空间内：</p>
@@ -151,6 +181,7 @@
     <li><strong>iPhone 和 iPad 上：你保存的效果</strong>，以及你加进照片墙背景的照片的缩小副本。</li>
     <li><strong>iPhone 和 iPad 上，开启天气时：</strong>最近一次的天气预报，以及获取它时所在的位置（见下文）。</li>
     <li><strong>iPhone 和 iPad 上：你是否已解锁 Faanke Pro。</strong></li>
+    <li><strong>iPhone 和 iPad 上，为歌词连接了 Spotify 时：</strong>你填入的 Client ID，以及 Spotify 发给 App 的登录凭证（存在设备的钥匙串里）。</li>
   </ul>
   <p>就这些，没有别的。不涉及姓名、邮箱、设备标识符，也没有使用统计和崩溃上报。没有服务器，所以这些内容在别处也没有任何副本。</p>
 
@@ -168,6 +199,17 @@
   </ul>
   <p>你可以在 Faanke 的设置里关闭天气，也可以随时在 iOS「设置 › 隐私与安全性 › 定位服务」里收回定位权限。</p>
 
+  <h2>iPhone 和 iPad 版：歌词</h2>
+  <p>歌词默认关闭，只有你在台钟效果里打开歌词，并连接一个音乐 App 之后才会使用。开启之后：</p>
+  <ul>
+    <li><strong>Apple Music：</strong>经你允许后，Faanke 在本机读取「音乐」App 正在播放哪首歌、播到哪里，不会翻看你资料库里的其他内容。</li>
+    <li><strong>Spotify：</strong>你在 Spotify 自己的页面上登录，Faanke 看不到你的密码。歌词显示在屏幕上时，App 会直接向 Spotify 询问正在播放哪首歌、播到哪里；它无法更改你 Spotify 账号里的任何东西。Spotify 按照它自己的<a href="https://www.spotify.com/privacy">隐私政策</a>处理这些请求。</li>
+    <li><strong>查找歌词：</strong>歌名、歌手、专辑和时长会发送给 <a href="https://lrclib.net">LRCLIB</a>——一个由他人运营的公共歌词库，同时附上一个表明请求来自 Faanke 的编号，所有用户的编号都一样。不会发送姓名、账号或位置。</li>
+    <li>和访问任何网站一样，LRCLIB 的服务器看得到你的 IP 地址，并可能把它和请求一起记入日志。LRCLIB 还会统计大家搜索了什么，不与个人关联，并可能公开展示热门搜索。详见它的<a href="https://lrclib.net/privacy">隐私政策</a>。</li>
+    <li>歌曲信息和歌词只保存在内存里，App 关闭后就没有了。这些内容我们一概收不到。</li>
+  </ul>
+  <p>你可以随时在效果里关闭歌词，或在歌词选项里断开 Apple Music 或 Spotify。断开 Spotify 会把它的登录凭证从设备上删除。</p>
+
   <h2>照片（iPhone 与 iPad）</h2>
   <p>照片墙用的照片通过 Apple 自带的照片选择器挑选，所以 Faanke 拿不到你的图库——只拿得到你选中的那几张。每张会在 App 内保存一份缩小的副本；没有任何已保存效果再用到的副本会被删除。</p>
 
@@ -181,11 +223,11 @@
   <p>反馈按钮会在你自己的邮件 App 里打开一封写给我们的邮件，预先填好 App 版本、iOS 版本、机型和语言，方便我们复现问题。发送前你可以看到并修改全部内容，你不发就什么都不会发出。你的邮箱地址只用于回复你。</p>
 
   <h2>没有第三方</h2>
-  <p>Faanke 不含任何统计 SDK、广告 SDK 或崩溃收集组件，也没有任何形式的追踪。除了上面说的发给 Apple 的天气请求，不与任何人共享任何东西，也绝不出售。</p>
+  <p>Faanke 不含任何统计 SDK、广告 SDK 或崩溃收集组件，也没有任何形式的追踪。除了上面说的发给 Apple 的天气请求，以及发给 LRCLIB 和 Spotify 的歌词请求，不与任何人共享任何东西，也绝不出售。</p>
 
   <h2>删除你的数据</h2>
   <p><strong>Mac：</strong>把 Faanke 拖进废纸篓，它的沙盒容器会连同全部记录和偏好设置一起被删除。</p>
-  <p><strong>iPhone 和 iPad：</strong>删除 App 会删掉它的记录、效果、照片、设置和天气数据。唯一的例外是钥匙串里那个很小的「已解锁」标记，iOS 可能会在删除 App 后保留它；它不含任何个人信息，也从不离开这台设备。如果你把 iPhone 或 iPad 备份到 iCloud 或电脑，iOS 会像对待所有 App 一样把 Faanke 的数据包含在备份里。</p>
+  <p><strong>iPhone 和 iPad：</strong>删除 App 会删掉它的记录、效果、照片、设置和天气数据。唯一的例外是钥匙串里那个很小的「已解锁」标记，iOS 可能会在删除 App 后保留它；它不含任何个人信息，也从不离开这台设备。如果你连接过 Spotify，它的登录凭证也存在钥匙串里，同样可能被保留；想立刻清除，请在删除 App 前先断开 Spotify。否则，下次重新安装并打开 Faanke 时，App 会把它清掉。如果你把 iPhone 或 iPad 备份到 iCloud 或电脑，iOS 会像对待所有 App 一样把 Faanke 的数据包含在备份里。</p>
 
   <h2>儿童</h2>
   <p>Faanke 适合任何年龄使用。它不收集任何人的个人信息，儿童也不例外。</p>
@@ -197,13 +239,13 @@
   <p>关于隐私或 Faanke 的任何问题：
   <a href="mailto:kwoksw96@gmail.com">kwoksw96@gmail.com</a></p>
 
-  <p class="updated">最后更新：2026 年 10 月 1 日</p>
+  <p class="updated">最后更新：2026 年 12 月 25 日</p>
 </section>
 
 <!-- ========================= 繁體中文 ========================= -->
 <section data-lang="zh-Hant">
-  <p class="lede">Faanke 沒有伺服器、沒有帳號、沒有統計，關於你的一切都只留在你自己的裝置上。Mac
-  版完全不連網；iPhone 和 iPad 版只為一個可選功能——天氣——連網，而且只和 Apple 通訊。</p>
+  <p class="lede">Faanke 沒有伺服器、沒有帳號、沒有統計，我們收不到任何關於你的資訊。Mac
+  版完全不連網；iPhone 和 iPad 版只為兩個可選功能連網：天氣，只和 Apple 通訊；歌詞，和歌詞庫 LRCLIB 通訊，如果你連接了 Spotify，也和 Spotify 通訊。</p>
 
   <h2>Faanke 會儲存什麼</h2>
   <p>Faanke 儲存的所有內容都只存在你自己的 Mac、iPhone 或 iPad 上，位於 App 自己的儲存空間內：</p>
@@ -213,6 +255,7 @@
     <li><strong>iPhone 和 iPad 上：你儲存的效果</strong>，以及你加進相片牆背景的照片的縮小副本。</li>
     <li><strong>iPhone 和 iPad 上，開啟天氣時：</strong>最近一次的天氣預報，以及取得它時所在的位置（見下文）。</li>
     <li><strong>iPhone 和 iPad 上：你是否已解鎖 Faanke Pro。</strong></li>
+    <li><strong>iPhone 和 iPad 上，為歌詞連接了 Spotify 時：</strong>你填入的 Client ID，以及 Spotify 發給 App 的登入憑證（存在裝置的鑰匙圈裡）。</li>
   </ul>
   <p>就這些，沒有其他。不涉及姓名、電子郵件、裝置識別碼，也沒有使用統計和當機回報。沒有伺服器，所以這些內容在別處也沒有任何副本。</p>
 
@@ -230,6 +273,17 @@
   </ul>
   <p>你可以在 Faanke 的設定裡關閉天氣，也可以隨時在 iOS「設定 › 隱私權與安全性 › 定位服務」裡收回定位權限。</p>
 
+  <h2>iPhone 和 iPad 版：歌詞</h2>
+  <p>歌詞預設關閉，只有你在檯鐘效果裡開啟歌詞，並連接一個音樂 App 之後才會使用。開啟之後：</p>
+  <ul>
+    <li><strong>Apple Music：</strong>經你允許後，Faanke 在本機讀取「音樂」App 正在播放哪首歌、播到哪裡，不會翻看你資料庫裡的其他內容。</li>
+    <li><strong>Spotify：</strong>你在 Spotify 自己的頁面上登入，Faanke 看不到你的密碼。歌詞顯示在螢幕上時，App 會直接向 Spotify 詢問正在播放哪首歌、播到哪裡；它無法更改你 Spotify 帳號裡的任何東西。Spotify 依照它自己的<a href="https://www.spotify.com/privacy">隱私權政策</a>處理這些請求。</li>
+    <li><strong>查找歌詞：</strong>歌名、歌手、專輯和時長會傳送給 <a href="https://lrclib.net">LRCLIB</a>——一個由他人營運的公共歌詞庫，同時附上一個表明請求來自 Faanke 的編號，所有使用者的編號都一樣。不會傳送姓名、帳號或位置。</li>
+    <li>和造訪任何網站一樣，LRCLIB 的伺服器看得到你的 IP 位址，並可能把它和請求一起記入日誌。LRCLIB 還會統計大家搜尋了什麼，不與個人連結，並可能公開顯示熱門搜尋。詳見它的<a href="https://lrclib.net/privacy">隱私權政策</a>。</li>
+    <li>歌曲資訊和歌詞只保存在記憶體裡，App 關閉後就沒有了。這些內容我們一概收不到。</li>
+  </ul>
+  <p>你可以隨時在效果裡關閉歌詞，或在歌詞選項裡中斷 Apple Music 或 Spotify 的連接。中斷 Spotify 會把它的登入憑證從裝置上刪除。</p>
+
   <h2>照片（iPhone 與 iPad）</h2>
   <p>相片牆用的照片透過 Apple 內建的照片選擇器挑選，所以 Faanke 拿不到你的圖庫——只拿得到你選中的那幾張。每張會在 App 內保存一份縮小的副本；沒有任何已儲存效果再用到的副本會被刪除。</p>
 
@@ -243,11 +297,11 @@
   <p>回饋按鈕會在你自己的郵件 App 裡打開一封寫給我們的郵件，預先填好 App 版本、iOS 版本、機型和語言，方便我們重現問題。傳送前你可以看到並修改全部內容，你不送出就什麼都不會傳出。你的電子郵件地址只用於回覆你。</p>
 
   <h2>沒有第三方</h2>
-  <p>Faanke 不含任何統計 SDK、廣告 SDK 或當機收集元件，也沒有任何形式的追蹤。除了上面說的傳給 Apple 的天氣請求，不與任何人分享任何東西，也絕不販售。</p>
+  <p>Faanke 不含任何統計 SDK、廣告 SDK 或當機收集元件，也沒有任何形式的追蹤。除了上面說的傳給 Apple 的天氣請求，以及傳給 LRCLIB 和 Spotify 的歌詞請求，不與任何人分享任何東西，也絕不販售。</p>
 
   <h2>刪除你的資料</h2>
   <p><strong>Mac：</strong>把 Faanke 拖進垃圾桶，它的沙盒容器會連同全部記錄和偏好設定一起被刪除。</p>
-  <p><strong>iPhone 和 iPad：</strong>刪除 App 會刪掉它的記錄、效果、照片、設定和天氣資料。唯一的例外是鑰匙圈裡那個很小的「已解鎖」標記，iOS 可能會在刪除 App 後保留它；它不含任何個人資訊，也從不離開這台裝置。如果你把 iPhone 或 iPad 備份到 iCloud 或電腦，iOS 會像對待所有 App 一樣把 Faanke 的資料包含在備份裡。</p>
+  <p><strong>iPhone 和 iPad：</strong>刪除 App 會刪掉它的記錄、效果、照片、設定和天氣資料。唯一的例外是鑰匙圈裡那個很小的「已解鎖」標記，iOS 可能會在刪除 App 後保留它；它不含任何個人資訊，也從不離開這台裝置。如果你連接過 Spotify，它的登入憑證也存在鑰匙圈裡，同樣可能被保留；想立刻清除，請在刪除 App 前先中斷 Spotify。否則，下次重新安裝並打開 Faanke 時，App 會把它清掉。如果你把 iPhone 或 iPad 備份到 iCloud 或電腦，iOS 會像對待所有 App 一樣把 Faanke 的資料包含在備份裡。</p>
 
   <h2>兒童</h2>
   <p>Faanke 適合任何年齡使用。它不收集任何人的個人資訊，兒童也不例外。</p>
@@ -259,13 +313,13 @@
   <p>關於隱私或 Faanke 的任何問題：
   <a href="mailto:kwoksw96@gmail.com">kwoksw96@gmail.com</a></p>
 
-  <p class="updated">最後更新：2026 年 10 月 1 日</p>
+  <p class="updated">最後更新：2026 年 12 月 25 日</p>
 </section>
 
 <!-- ========================= 日本語 ========================= -->
 <section data-lang="ja">
-  <p class="lede">Faanke にはサーバーもアカウントも利用統計もなく、あなたに関する情報はお使いのデバイスの中にしか残りません。Mac
-  版はネットワークを一切使いません。iPhone・iPad 版がネットワークを使うのは任意の機能である天気だけで、その通信先も Apple だけです。</p>
+  <p class="lede">Faanke にはサーバーもアカウントも利用統計もなく、あなたに関する情報が私たちに届くことはありません。Mac
+  版はネットワークを一切使いません。iPhone・iPad 版がネットワークを使うのは任意の機能 2 つだけです。天気（通信先は Apple のみ）と歌詞（通信先は歌詞ライブラリの LRCLIB と、接続した場合は Spotify）です。</p>
 
   <h2>Faanke が保存するもの</h2>
   <p>Faanke が保存する内容はすべて、お使いの Mac、iPhone、iPad 上の App 専用の領域にのみ存在します。</p>
@@ -275,6 +329,7 @@
     <li><strong>iPhone・iPad：保存したエフェクト</strong>と、フォトウォールの背景に追加した写真の縮小コピー。</li>
     <li><strong>iPhone・iPad で天気をオンにしている場合：</strong>直近の天気予報と、それを取得した場所（下記参照）。</li>
     <li><strong>iPhone・iPad：Faanke Pro を解放済みかどうか。</strong></li>
+    <li><strong>iPhone・iPad で歌詞のために Spotify を接続している場合：</strong>入力した Client ID と、Spotify が App に発行したサインイン情報（デバイスのキーチェーンに保存）。</li>
   </ul>
   <p>以上がすべてです。氏名、メールアドレス、デバイス識別子、利用統計、クラッシュレポートのいずれも扱いません。サーバーがないため、これらのコピーがほかの場所に存在することもありません。</p>
 
@@ -292,6 +347,17 @@
   </ul>
   <p>天気は Faanke の設定でオフにでき、位置情報へのアクセスは iOS の「設定 › プライバシーとセキュリティ › 位置情報サービス」でいつでも取り消せます。</p>
 
+  <h2>iPhone・iPad 版：歌詞</h2>
+  <p>歌詞は初期状態ではオフです。台時計のエフェクトで歌詞をオンにし、音楽 App を接続したときだけ使われます。オンにすると：</p>
+  <ul>
+    <li><strong>Apple Music：</strong>許可を得たうえで、「ミュージック」App で再生中の曲と再生位置をデバイス上で読み取ります。ライブラリのほかの内容を調べることはありません。</li>
+    <li><strong>Spotify：</strong>サインインは Spotify 自身のページで行うため、Faanke がパスワードを知ることはありません。歌詞を画面に表示している間、App は再生中の曲と再生位置を Spotify に直接問い合わせます。Spotify アカウントの内容を変更することはできません。これらのリクエストは Spotify の<a href="https://www.spotify.com/privacy">プライバシーポリシー</a>に従って扱われます。</li>
+    <li><strong>歌詞の検索：</strong>曲名、アーティスト、アルバム、長さを、第三者が運営する公開歌詞ライブラリ <a href="https://lrclib.net">LRCLIB</a> に送信します。あわせて、Faanke からのリクエストであることを示す ID も送りますが、これは全ユーザー共通です。氏名、アカウント、位置情報は送信しません。</li>
+    <li>ほかのウェブサイトと同様に、LRCLIB のサーバーからはあなたの IP アドレスが見え、リクエストとともに記録されることがあります。また LRCLIB は検索された内容を個人と結び付けずに集計し、人気の検索として公開することがあります。詳しくは LRCLIB の<a href="https://lrclib.net/privacy">プライバシーポリシー</a>をご覧ください。</li>
+    <li>曲の情報と歌詞はメモリ内にのみ保持され、App を終了すると消えます。私たちがこれらを受け取ることはありません。</li>
+  </ul>
+  <p>歌詞はエフェクトでいつでもオフにでき、Apple Music や Spotify の接続も歌詞のオプションからいつでも解除できます。Spotify の接続を解除すると、サインイン情報はデバイスから削除されます。</p>
+
   <h2>写真（iPhone・iPad）</h2>
   <p>フォトウォールの写真は Apple 標準の写真ピッカーで選ぶため、Faanke がライブラリ全体にアクセスすることはなく、選んだ写真だけを受け取ります。各写真の縮小コピーを App 内に保存し、保存済みのどのエフェクトにも使われなくなったコピーは削除します。</p>
 
@@ -305,11 +371,11 @@
   <p>フィードバックボタンを押すと、お使いのメール App で開発者宛てのメールが開き、問題を再現できるよう App のバージョン、iOS のバージョン、機種、言語があらかじめ記入されます。送信前にすべて確認・修正でき、あなたが送信しない限り何も送られません。メールアドレスは返信のためだけに使います。</p>
 
   <h2>第三者は関与しません</h2>
-  <p>Faanke には解析 SDK、広告 SDK、クラッシュレポーターは含まれておらず、いかなる形のトラッキングも行いません。上記の Apple への天気リクエストを除き、誰とも何も共有せず、販売することも決してありません。</p>
+  <p>Faanke には解析 SDK、広告 SDK、クラッシュレポーターは含まれておらず、いかなる形のトラッキングも行いません。上記の Apple への天気リクエストと、LRCLIB および Spotify への歌詞リクエストを除き、誰とも何も共有せず、販売することも決してありません。</p>
 
   <h2>データの削除</h2>
   <p><strong>Mac：</strong>Faanke をゴミ箱に入れると、サンドボックスコンテナごとすべての記録と設定が削除されます。</p>
-  <p><strong>iPhone・iPad：</strong>App を削除すると、記録、エフェクト、写真、設定、天気のデータが削除されます。唯一の例外はキーチェーン内の小さな「解放済み」フラグで、App の削除後も iOS が保持することがあります。個人情報は含まれず、デバイスの外に出ることもありません。iPhone や iPad を iCloud やコンピュータにバックアップしている場合、iOS はほかのすべての App と同様に Faanke のデータもバックアップに含めます。</p>
+  <p><strong>iPhone・iPad：</strong>App を削除すると、記録、エフェクト、写真、設定、天気のデータが削除されます。唯一の例外はキーチェーン内の小さな「解放済み」フラグで、App の削除後も iOS が保持することがあります。個人情報は含まれず、デバイスの外に出ることもありません。Spotify を接続していた場合、そのサインイン情報もキーチェーンにあり、同じように残ることがあります。すぐに消すには、App を削除する前に Spotify の接続を解除してください。解除しなかった場合は、Faanke を再インストールして開いたときに App が消去します。iPhone や iPad を iCloud やコンピュータにバックアップしている場合、iOS はほかのすべての App と同様に Faanke のデータもバックアップに含めます。</p>
 
   <h2>お子様について</h2>
   <p>Faanke はすべての年齢の方に安全です。お子様を含め、誰からも個人情報を収集しません。</p>
@@ -321,15 +387,15 @@
   <p>プライバシーや Faanke に関するご質問：
   <a href="mailto:kwoksw96@gmail.com">kwoksw96@gmail.com</a></p>
 
-  <p class="updated">最終更新：2026年10月1日</p>
+  <p class="updated">最終更新：2026年12月25日</p>
 </section>
 
 <!-- ========================= ESPAÑOL ========================= -->
 <section data-lang="es">
-  <p class="lede">Faanke no tiene servidor, ni cuenta, ni analíticas, y no guarda
-  nada sobre ti fuera de tu propio dispositivo. Faanke para Mac nunca usa la red.
-  Faanke para iPhone y iPad se conecta solo para una función opcional, el tiempo, y
-  entonces habla únicamente con Apple.</p>
+  <p class="lede">Faanke no tiene servidor, ni cuenta, ni analíticas, y no recibimos nada sobre ti.
+  Faanke para Mac nunca usa la red. Faanke para iPhone y iPad se conecta solo para dos
+  funciones opcionales: el tiempo, que habla con Apple, y las letras de canciones, que
+  hablan con la biblioteca de letras LRCLIB y, si lo conectas, con Spotify.</p>
 
   <h2>Qué guarda Faanke</h2>
   <p>Todo lo que Faanke guarda permanece en tu propio Mac, iPhone o iPad, dentro del
@@ -347,6 +413,9 @@
     <li><strong>En el iPhone y el iPad, si el tiempo está activado:</strong> el último
       pronóstico y el lugar para el que se obtuvo (ver abajo).</li>
     <li><strong>En el iPhone y el iPad: si has desbloqueado Faanke Pro.</strong></li>
+    <li><strong>En el iPhone y el iPad, si conectas Spotify para las letras:</strong> el
+      Client ID que has introducido y el inicio de sesión que Spotify da a la app,
+      guardado en el llavero del dispositivo.</li>
   </ul>
   <p>Esa es la lista completa. Sin nombre, sin correo, sin identificador de
   dispositivo, sin analíticas de uso, sin informes de fallos. No hay servidor,
@@ -382,6 +451,33 @@
   la ubicación en cualquier momento en Ajustes de iOS › Privacidad y seguridad ›
   Localización.</p>
 
+  <h2>Faanke para iPhone y iPad: letras de canciones</h2>
+  <p>Las letras están desactivadas hasta que las activas en un efecto del reloj y conectas una app de música. Cuando están activadas:</p>
+  <ul>
+    <li><strong>Apple Music:</strong> con tu permiso, Faanke lee en el propio dispositivo
+      qué canción suena en la app Música y por dónde va. No mira el resto de tu
+      biblioteca.</li>
+    <li><strong>Spotify:</strong> inicias sesión en la página de Spotify, así que Faanke
+      nunca ve tu contraseña. Mientras las letras están en pantalla, la app pregunta
+      directamente a Spotify qué canción suena y por dónde va. No puede cambiar nada en tu
+      cuenta de Spotify. Spotify trata estas solicitudes según su propia
+      <a href="https://www.spotify.com/privacy">política de privacidad</a>.</li>
+    <li><strong>Buscar la letra:</strong> el título, el artista, el álbum y la duración de la
+      canción se envían a <a href="https://lrclib.net">LRCLIB</a>, una biblioteca pública de
+      letras gestionada por terceros, junto con un identificador que indica que la solicitud
+      viene de Faanke. Ese identificador es el mismo para todos. No se envía ningún nombre,
+      cuenta ni ubicación.</li>
+    <li>Como en cualquier sitio web, los servidores de LRCLIB ven tu dirección IP y pueden
+      registrarla con la solicitud. LRCLIB también cuenta lo que se busca, sin asociarlo a
+      una persona, y puede mostrar públicamente las búsquedas más populares. Consulta su
+      <a href="https://lrclib.net/privacy">política de privacidad</a>.</li>
+    <li>Las canciones y las letras solo se guardan en memoria y desaparecen al cerrar la app.
+      Nosotros nunca recibimos nada de esto.</li>
+  </ul>
+  <p>Puedes desactivar las letras en el efecto, o desconectar Apple Music o Spotify en las
+  opciones de letras, cuando quieras. Al desconectar Spotify, su inicio de sesión se borra
+  del dispositivo.</p>
+
   <h2>Fotos (iPhone y iPad)</h2>
   <p>Las fotos de un muro de fotos se eligen con el selector de fotos de Apple,
   así que Faanke nunca accede a tu fototeca, solo a las fotos que eliges. Guarda
@@ -409,9 +505,8 @@
 
   <h2>Sin terceros</h2>
   <p>Faanke no contiene ningún SDK de analíticas ni de publicidad, ningún
-  informador de fallos ni seguimiento de ningún tipo. Aparte de las solicitudes
-  del tiempo a Apple descritas arriba, no se comparte nada con nadie, y nunca se
-  vende nada.</p>
+  informador de fallos ni seguimiento de ningún tipo. Aparte de las solicitudes del tiempo a Apple y de las solicitudes de letras a LRCLIB
+  y Spotify descritas arriba, no se comparte nada con nadie, y nunca se vende nada.</p>
 
   <h2>Eliminar tus datos</h2>
   <p><strong>Mac:</strong> mover Faanke a la Papelera elimina su contenedor
@@ -419,7 +514,9 @@
   <p><strong>iPhone y iPad:</strong> eliminar la app borra sus registros, efectos,
   fotos, ajustes y datos del tiempo. La única excepción es la pequeña marca de
   «desbloqueado» del llavero, que iOS puede conservar tras eliminar la app; no
-  contiene información personal y nunca sale del dispositivo. Si haces copia de
+  contiene información personal y nunca sale del dispositivo. Si conectaste Spotify, su inicio de sesión también está en el llavero y puede
+  conservarse igualmente; para borrarlo al momento, desconecta Spotify antes de eliminar la
+  app. Si no, Faanke lo borra cuando vuelves a instalar y abrir la app. Si haces copia de
   seguridad del iPhone o el iPad en iCloud o en un ordenador, iOS incluye los datos de
   Faanke en ella, como hace con cualquier app.</p>
 
@@ -435,15 +532,16 @@
   <p>Dudas sobre privacidad o sobre Faanke en general:
   <a href="mailto:kwoksw96@gmail.com">kwoksw96@gmail.com</a></p>
 
-  <p class="updated">Última actualización: 1 de octubre de 2026</p>
+  <p class="updated">Última actualización: 25 de diciembre de 2026</p>
 </section>
 
 <!-- ========================= FRANÇAIS ========================= -->
 <section data-lang="fr">
-  <p class="lede">Faanke n'a ni serveur, ni compte, ni statistiques, et ne garde
-  rien sur vous ailleurs que sur votre propre appareil. Faanke pour Mac n'utilise
-  jamais le réseau. Faanke pour iPhone et iPad ne se connecte que pour une fonction
-  facultative, la météo, et ne parle alors qu'à Apple.</p>
+  <p class="lede">Faanke n'a ni serveur, ni compte, ni statistiques, et nous ne recevons rien sur
+  vous. Faanke pour Mac n'utilise jamais le réseau. Faanke pour iPhone et iPad ne se
+  connecte que pour deux fonctions facultatives : la météo, qui s'adresse à Apple, et les
+  paroles de chansons, qui s'adressent à la bibliothèque de paroles LRCLIB et, si vous le
+  connectez, à Spotify.</p>
 
   <h2>Ce que Faanke enregistre</h2>
   <p>Tout ce que Faanke enregistre reste sur votre propre Mac, iPhone ou iPad, dans le
@@ -462,6 +560,9 @@
       prévisions et le lieu pour lequel elles ont été obtenues (voir plus
       bas).</li>
     <li><strong>Sur iPhone et iPad : si vous avez débloqué Faanke Pro.</strong></li>
+    <li><strong>Sur iPhone et iPad, si vous connectez Spotify pour les paroles :</strong>
+      le Client ID que vous avez saisi et la connexion que Spotify accorde à l'app,
+      conservée dans le trousseau de l'appareil.</li>
   </ul>
   <p>C'est la liste complète. Aucun nom, aucune adresse e-mail, aucun
   identifiant d'appareil, aucune statistique d'usage, aucun rapport d'incident.
@@ -498,6 +599,33 @@
   l'accès à la position à tout moment dans Réglages iOS › Confidentialité et
   sécurité › Service de localisation.</p>
 
+  <h2>Faanke pour iPhone et iPad : paroles de chansons</h2>
+  <p>Les paroles sont désactivées tant que vous ne les activez pas dans un effet de l'horloge et que vous ne connectez pas une app de musique. Quand elles sont activées :</p>
+  <ul>
+    <li><strong>Apple Music :</strong> avec votre autorisation, Faanke lit sur l'appareil
+      quel morceau est en cours dans l'app Musique et où en est la lecture. Il ne parcourt
+      pas le reste de votre bibliothèque.</li>
+    <li><strong>Spotify :</strong> vous vous connectez sur la page de Spotify, Faanke ne voit
+      donc jamais votre mot de passe. Tant que les paroles sont à l'écran, l'app demande
+      directement à Spotify quel morceau est en cours et où en est la lecture. Elle ne peut
+      rien modifier dans votre compte Spotify. Spotify traite ces requêtes selon sa propre
+      <a href="https://www.spotify.com/privacy">politique de confidentialité</a>.</li>
+    <li><strong>Recherche des paroles :</strong> le titre, l'artiste, l'album et la durée du
+      morceau sont envoyés à <a href="https://lrclib.net">LRCLIB</a>, une bibliothèque de
+      paroles publique gérée par des tiers, avec un identifiant indiquant que la requête
+      vient de Faanke. Cet identifiant est le même pour tout le monde. Aucun nom, compte ni
+      position n'est envoyé.</li>
+    <li>Comme pour tout site web, les serveurs de LRCLIB voient votre adresse IP et peuvent
+      l'enregistrer avec la requête. LRCLIB compte aussi ce qui est recherché, sans le relier
+      à une personne, et peut afficher publiquement les recherches populaires. Voir sa
+      <a href="https://lrclib.net/privacy">politique de confidentialité</a>.</li>
+    <li>Les morceaux et les paroles ne sont gardés qu'en mémoire et disparaissent à la
+      fermeture de l'app. Nous n'en recevons jamais rien.</li>
+  </ul>
+  <p>Vous pouvez à tout moment désactiver les paroles dans l'effet, ou déconnecter Apple
+  Music ou Spotify dans les options des paroles. Déconnecter Spotify supprime sa connexion
+  de l'appareil.</p>
+
   <h2>Photos (iPhone et iPad)</h2>
   <p>Les photos d'un mur de photos sont choisies dans le sélecteur de photos
   d'Apple : Faanke n'accède jamais à votre photothèque, seulement aux photos que
@@ -526,9 +654,8 @@
 
   <h2>Aucun tiers</h2>
   <p>Faanke ne contient aucun SDK d'analyse ou de publicité, aucun rapporteur
-  d'incidents et aucun traçage d'aucune sorte. En dehors des requêtes météo à
-  Apple décrites plus haut, rien n'est partagé avec qui que ce soit, et rien
-  n'est jamais vendu.</p>
+  d'incidents et aucun traçage d'aucune sorte. En dehors des requêtes météo à Apple et des requêtes de paroles à LRCLIB et Spotify
+  décrites plus haut, rien n'est partagé avec qui que ce soit, et rien n'est jamais vendu.</p>
 
   <h2>Supprimer vos données</h2>
   <p><strong>Mac :</strong> mettre Faanke à la corbeille supprime son conteneur
@@ -537,7 +664,10 @@
   ses photos, ses réglages et ses données météo. La seule exception est le petit
   indicateur « débloqué » du trousseau, qu'iOS peut conserver après la
   suppression de l'app ; il ne contient aucune information personnelle et ne
-  quitte jamais l'appareil. Si vous sauvegardez votre iPhone ou iPad sur iCloud ou sur un
+  quitte jamais l'appareil. Si vous avez connecté Spotify, sa connexion se trouve aussi dans le trousseau et
+  peut être conservée de la même façon ; pour la supprimer tout de suite, déconnectez
+  Spotify avant de supprimer l'app. Sinon, Faanke l'efface si vous réinstallez et ouvrez
+  l'app. Si vous sauvegardez votre iPhone ou iPad sur iCloud ou sur un
   ordinateur, iOS inclut les données de Faanke dans cette sauvegarde, comme pour
   toute app.</p>
 
@@ -553,15 +683,15 @@
   <p>Questions sur la confidentialité ou sur Faanke en général :
   <a href="mailto:kwoksw96@gmail.com">kwoksw96@gmail.com</a></p>
 
-  <p class="updated">Dernière mise à jour : 1er octobre 2026</p>
+  <p class="updated">Dernière mise à jour : 25 décembre 2026</p>
 </section>
 
 <!-- ========================= DEUTSCH ========================= -->
 <section data-lang="de">
-  <p class="lede">Faanke hat keinen Server, kein Konto und keine Analyse und
-  speichert nichts über dich außer auf deinem eigenen Gerät. Faanke für den Mac
-  nutzt das Netzwerk nie. Faanke für iPhone und iPad geht nur für eine optionale
-  Funktion online, das Wetter, und spricht dann ausschließlich mit Apple.</p>
+  <p class="lede">Faanke hat keinen Server, kein Konto und keine Analyse, und wir erhalten nichts über
+  dich. Faanke für den Mac nutzt das Netzwerk nie. Faanke für iPhone und iPad geht nur für
+  zwei optionale Funktionen online: das Wetter, das mit Apple spricht, und Songtexte, die mit
+  der Songtext-Bibliothek LRCLIB und, falls du es verbindest, mit Spotify sprechen.</p>
 
   <h2>Was Faanke speichert</h2>
   <p>Alles, was Faanke speichert, bleibt auf deinem eigenen Mac, iPhone oder iPad, im
@@ -580,6 +710,9 @@
       letzte Vorhersage und der Ort, für den sie abgerufen wurde (siehe
       unten).</li>
     <li><strong>Auf iPhone und iPad: ob du Faanke Pro freigeschaltet hast.</strong></li>
+    <li><strong>Auf iPhone und iPad, wenn du Spotify für Songtexte verbindest:</strong> die
+      eingegebene Client ID und die Anmeldung, die Spotify der App erteilt, gesichert im
+      Schlüsselbund des Geräts.</li>
   </ul>
   <p>Das ist die vollständige Liste. Kein Name, keine E-Mail-Adresse, keine
   Gerätekennung, keine Nutzungsanalyse, keine Absturzberichte. Es gibt keinen
@@ -617,6 +750,32 @@
   Standortzugriff jederzeit in den iOS-Einstellungen › Datenschutz &amp;
   Sicherheit › Ortungsdienste entziehen.</p>
 
+  <h2>Faanke für iPhone und iPad: Songtexte</h2>
+  <p>Songtexte sind aus, bis du sie in einem Uhr-Effekt einschaltest und eine Musik-App verbindest. Wenn sie an sind:</p>
+  <ul>
+    <li><strong>Apple Music:</strong> Mit deiner Erlaubnis liest Faanke auf dem Gerät, welcher
+      Titel in der App „Musik“ läuft und an welcher Stelle. Den Rest deiner Mediathek sieht
+      es sich nicht an.</li>
+    <li><strong>Spotify:</strong> Du meldest dich auf der Seite von Spotify an, Faanke sieht
+      dein Passwort also nie. Solange Songtexte angezeigt werden, fragt die App direkt bei
+      Spotify, welcher Titel läuft und an welcher Stelle. Sie kann in deinem Spotify-Konto
+      nichts ändern. Spotify verarbeitet diese Anfragen nach seiner eigenen
+      <a href="https://www.spotify.com/privacy">Datenschutzerklärung</a>.</li>
+    <li><strong>Songtexte finden:</strong> Titel, Interpret, Album und Länge des Songs werden an
+      <a href="https://lrclib.net">LRCLIB</a> gesendet, eine öffentliche, von Dritten
+      betriebene Songtext-Bibliothek, zusammen mit einer Kennung, die zeigt, dass die Anfrage
+      von Faanke kommt. Diese Kennung ist für alle gleich. Name, Konto oder Standort werden
+      nicht gesendet.</li>
+    <li>Wie bei jeder Website sehen die Server von LRCLIB deine IP-Adresse und können sie mit der
+      Anfrage protokollieren. LRCLIB zählt außerdem, wonach gesucht wird, ohne Bezug zu einer
+      Person, und kann beliebte Suchen öffentlich anzeigen. Siehe die
+      <a href="https://lrclib.net/privacy">Datenschutzerklärung</a> von LRCLIB.</li>
+    <li>Songs und Songtexte bleiben nur im Arbeitsspeicher und sind weg, sobald die App beendet
+      wird. Wir erhalten davon nichts.</li>
+  </ul>
+  <p>Du kannst Songtexte jederzeit im Effekt ausschalten oder Apple Music bzw. Spotify in den
+  Songtext-Optionen trennen. Wenn du Spotify trennst, wird die Anmeldung vom Gerät gelöscht.</p>
+
   <h2>Fotos (iPhone und iPad)</h2>
   <p>Fotos für eine Fotowand wählst du in Apples eigener Fotoauswahl aus. Faanke
   erhält daher nie Zugriff auf deine Mediathek, sondern nur auf die Fotos, die
@@ -645,8 +804,8 @@
 
   <h2>Keine Dritten</h2>
   <p>Faanke enthält kein Analyse-SDK, kein Werbe-SDK, keinen Absturzberichter
-  und kein Tracking jeglicher Art. Abgesehen von den oben beschriebenen
-  Wetteranfragen an Apple wird nichts mit irgendjemandem geteilt, und es wird
+  und kein Tracking jeglicher Art. Abgesehen von den oben beschriebenen Wetteranfragen an Apple und den
+  Songtext-Anfragen an LRCLIB und Spotify wird nichts mit irgendjemandem geteilt, und es wird
   nie etwas verkauft.</p>
 
   <h2>Deine Daten löschen</h2>
@@ -656,7 +815,9 @@
   Aufzeichnungen, Effekte, Fotos, Einstellungen und Wetterdaten entfernt. Die
   einzige Ausnahme ist die kleine „Freigeschaltet“-Markierung im
   Schlüsselbund, die iOS nach dem Löschen der App behalten kann; sie enthält
-  keine persönlichen Informationen und verlässt das Gerät nie. Wenn du dein iPhone oder iPad in iCloud oder auf einem Computer sicherst, nimmt iOS die Daten von
+  keine persönlichen Informationen und verlässt das Gerät nie. Wenn du Spotify verbunden hattest, liegt auch diese Anmeldung im Schlüsselbund und
+  kann ebenso erhalten bleiben. Um sie sofort zu entfernen, trenne Spotify, bevor du die App
+  löschst. Andernfalls löscht Faanke sie, wenn du die App erneut installierst und öffnest. Wenn du dein iPhone oder iPad in iCloud oder auf einem Computer sicherst, nimmt iOS die Daten von
   Faanke in diese Sicherung auf, wie bei jeder App.</p>
 
   <h2>Kinder</h2>
@@ -671,7 +832,7 @@
   <p>Fragen zum Datenschutz oder zu Faanke allgemein:
   <a href="mailto:kwoksw96@gmail.com">kwoksw96@gmail.com</a></p>
 
-  <p class="updated">Zuletzt aktualisiert: 1. Oktober 2026</p>
+  <p class="updated">Zuletzt aktualisiert: 25. Dezember 2026</p>
 </section>
 
 </div>
